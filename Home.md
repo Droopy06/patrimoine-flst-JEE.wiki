@@ -2,7 +2,7 @@ Welcome to the patrimoine-flst-JEE wiki!
 
 # Version alpha feature:
 1. Home-page
-2. Import the database in collection
+2. Import the collection in database 
 3. Export the collection
 
 # Documentation:
